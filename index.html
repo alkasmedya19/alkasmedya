@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alkas Medya - Sosyal medya, dijital reklam, fotoğraf, video ve web tasarım çözümleri.">
+  <meta name="theme-color" content="#101014">
+  <title>ALKAS MEDYA | Dijitalde İz Bırak</title>
+  <style>
+    :root{--bg:#0d0d12;--panel:#17171f;--gold:#e5b84b;--text:#f7f5ef;--muted:#aaa8b2}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,91%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(13,13,18,.92);backdrop-filter:blur(12px);border-bottom:1px solid #ffffff14}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;letter-spacing:2px;font-size:23px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:26px;font-size:14px;color:#ddd}nav a:hover,.footer a:hover{color:var(--gold)}
+    .menu{display:none;background:none;border:1px solid #ffffff33;color:white;padding:8px 12px;border-radius:8px;font-size:20px}
+    .hero{min-height:660px;display:grid;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#0d0d12 8%,#0d0d12df 48%,#0d0d1266),url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1800&q=85') center/cover}
+    .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 45%,#e5b84b20,transparent 38%);pointer-events:none}
+    .hero-content{position:relative;max-width:690px;padding:100px 0}.eyebrow{color:var(--gold);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(43px,7vw,76px);line-height:1.04;margin:18px 0}.hero p{color:#c4c1ca;max-width:570px;font-size:18px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.btn{padding:13px 22px;border-radius:8px;font-weight:700;display:inline-block;border:1px solid var(--gold)}.primary{background:var(--gold);color:#17130a}.secondary{color:white}
+    section{padding:88px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.section-head h2{font-size:clamp(30px,4vw,43px);margin:8px 0}.section-head p{color:var(--muted)}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about img{width:100%;height:390px;object-fit:cover;border-radius:16px}.about h2{font-size:38px;line-height:1.15}.about p{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.card{background:var(--panel);padding:25px;border:1px solid #ffffff12;border-radius:14px;transition:.2s}.card:hover{transform:translateY(-5px);border-color:#e5b84b77}.symbol{font-size:27px;color:var(--gold)}.card h3{margin:12px 0 7px}.card p{color:var(--muted);font-size:14px}
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.gallery img{width:100%;height:245px;object-fit:cover;border-radius:12px;display:block;transition:.25s}.gallery img:hover{transform:scale(1.02)}
+    .band{background:linear-gradient(110deg,#211b10,#17171f);border-top:1px solid #e5b84b33;border-bottom:1px solid #e5b84b33;text-align:center}.band h2{font-size:clamp(28px,4vw,42px);margin:0 0 12px}.band p{color:var(--muted)}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact-box{background:var(--panel);border:1px solid #ffffff12;padding:28px;border-radius:14px}.contact-box p{color:var(--muted)}.contact a{color:var(--gold)}
+    footer{padding:28px 0;border-top:1px solid #ffffff18;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:850px){.cards{grid-template-columns:repeat(2,1fr)}.about,.contact{grid-template-columns:1fr}.about img{height:300px}}
+    @media(max-width:620px){.nav{height:66px}nav{display:none;position:absolute;top:66px;left:0;right:0;background:#14141b;padding:18px 5%;flex-direction:column;gap:15px;border-bottom:1px solid #ffffff22}.menu{display:block}.hero{min-height:590px;background-position:60% center}.hero-content{padding:80px 0}.hero p{font-size:16px}section{padding:66px 0}.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:160px}.about h2{font-size:32px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#anasayfa">ALKAS<span>MEDYA</span></a>
+  <button class="menu" aria-label="Menüyü aç" onclick="document.querySelector('nav').style.display=document.querySelector('nav').style.display==='flex'?'none':'flex'">☰</button>
+  <nav>
+    <a href="#anasayfa">Ana Sayfa</a><a href="#hakkimizda">Hakkımızda</a><a href="#hizmetler">Hizmetler</a><a href="#galeri">Galeri</a><a href="#iletisim">İletişim</a>
+  </nav>
+</div></header>
+<main>
+  <section class="hero" id="anasayfa">
+    <div class="wrap"><div class="hero-content">
+      <div class="eyebrow">Fikirden etkiye, dijital çözümler</div>
+      <h1>Markanı dijitalde<br><span style="color:var(--gold)">öne çıkar.</span></h1>
+      <p>Yaratıcı fikirleri güçlü tasarımlara dönüştürüyoruz. Sosyal medya, dijital reklam, fotoğraf, video ve web tasarım çözümleriyle markana değer kat.</p>
+      <div class="actions"><a class="btn primary" href="#hizmetler">Hizmetlerimizi keşfet</a><a class="btn secondary" href="#iletisim">Bizimle iletişime geç</a></div>
+    </div></div>
+  </section>
+  <section id="hakkimizda"><div class="wrap about">
+    <img src="https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=1000&q=85" alt="Yaratıcı çalışma alanı">
+    <div><div class="eyebrow">Alkas Medya</div><h2>Yaratıcılık, teknoloji ve güçlü iletişim.</h2>
+    <p>Alkas Medya; markaların dijital dünyada kendini doğru anlatmasına yardımcı olmak için tasarım ve medya çözümlerini bir araya getiren yaratıcı bir ajans konseptidir.</p>
+    <p>Her projede hedefimiz; sade, dikkat çekici ve kullanışlı işler ortaya koymak.</p></div>
+  </div></section>
+  <section id="hizmetler" style="background:#111117"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Neler yapıyoruz?</div><h2>Hizmetlerimiz</h2><p>İhtiyacına uygun dijital çözümler tek çatı altında.</p></div>
+    <div class="cards">
+      <article class="card"><div class="symbol">✦</div><h3>Sosyal Medya</h3><p>İçerik planlama, hesap düzeni ve markana uygun paylaşım tasarımları.</p></article>
+      <article class="card"><div class="symbol">◉</div><h3>Fotoğraf & Video</h3><p>Ürün, mekan ve tanıtım içerikleri için yaratıcı görsel çalışmalar.</p></article>
+      <article class="card"><div class="symbol">⌘</div><h3>Web Tasarım</h3><p>Mobil uyumlu, modern ve kullanıcı dostu web sitesi tasarımları.</p></article>
+      <article class="card"><div class="symbol">↗</div><h3>Dijital Reklam</h3><p>Marka bilinirliğini destekleyen kampanya ve reklam tasarımları.</p></article>
+    </div>
+  </div></section>
+  <section id="galeri"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">İlham veren işler</div><h2>Yaratıcı dünyamız</h2><p>Alkas Medya'nın görsel dünyasından örnek kareler.</p></div>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=85" alt="Modern ofis tasarımı">
+      <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=85" alt="Fotoğraf çekimi">
+      <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=800&q=85" alt="Video prodüksiyon">
+      <img src="https://images.unsplash.com/photo-1559028006-448665bd7c7f?auto=format&fit=crop&w=800&q=85" alt="Tasarım çalışma alanı">
+      <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=800&q=85" alt="Grafik tasarım örneği">
+      <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&q=85" alt="Ekip çalışması">
+    </div>
+  </div></section>
+  <section class="band"><div class="wrap"><h2>Bir sonraki projen hazır mı?</h2><p>Fikrini birlikte güçlü bir dijital deneyime dönüştürelim.</p><a class="btn primary" href="#iletisim">İletişime geç</a></div></section>
+  <section id="iletisim"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Bize ulaş</div><h2>İletişim</h2><p>Projen hakkında konuşmak için bize ulaşabilirsin.</p></div>
+    <div class="contact">
+      <div class="contact-box"><h3>ALKAS MEDYA</h3><p>Dijital medya • Tasarım • İçerik üretimi</p><p>📍 Türkiye</p><p>✉️ E-posta: <a href="mailto:info@alkasmedya.com">info@alkasmedya.com</a></p><p>Not: Yayına almadan önce gerçek telefon, e-posta ve sosyal medya hesapları eklenmelidir.</p></div>
+      <div class="contact-box"><h3>Çalışmalarımızı takip et</h3><p>Sosyal medya hesap bağlantılarını buraya ekleyebilirsin.</p><p><a href="#anasayfa">Instagram</a> · <a href="#anasayfa">YouTube</a> · <a href="#anasayfa">TikTok</a></p><p>İş birliği ve proje talepleri için e-posta gönderebilirsin.</p></div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> ALKAS MEDYA. Tüm hakları saklıdır.</span><span>Dijitalde iz bırak.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{if(innerWidth<=620)document.querySelector('nav').style.display='none'}));</script>
+</body></html>
